@@ -10,9 +10,10 @@ const Post = () => {
             <span className="font-medium">Shashwat Mishra</span>    
             </div>
         </div>
-      </div>
+      
       <Comments/>
     </div>
+    
   );
 };
 
